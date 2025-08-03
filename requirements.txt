@@ -1,0 +1,13 @@
+# Dépendances pour le projet d'envoi automatique d'emails
+
+# Gestion des variables d'environnement (recommandé)
+python-dotenv
+
+# Optionnel: pour les emails avec formatting avancé
+Jinja2
+
+# Optionnel: pour lire des fichiers CSV avec des listes de destinataires
+pandas
+
+# Optionnel: pour la validation des adresses email
+email-validator

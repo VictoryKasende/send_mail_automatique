@@ -1,0 +1,12 @@
+Bonjour {nom_complet},
+
+{titre_principal}
+{'=' * 50}
+
+{contenu_principal}
+
+---
+L'équipe LTL TV
+
+Vous recevez cette newsletter car vous êtes abonné(e) à LTL TV.
+Pour toute question : info.ltltv@gmail.com
